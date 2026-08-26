@@ -251,33 +251,152 @@ This approach is useful when recognizing gestures that involve movement over tim
 ## 📁 Project Structure
 
 ```text
-Sign2Voice/
+Main_s2V/
 │
-├── Dataset/
-│   ├── A/
-│   ├── B/
-│   ├── C/
-│   └── ...
+├── .vscode/
 │
-├── models/
-│   └── sign_language_model.h5
+├── dataset - Gesture Speech/
+│   ├── a/
+│   ├── b/
+│   ├── c/
+│   ├── d/
+│   ├── e/
+│   ├── f/
+│   ├── g/
+│   ├── h/
+│   ├── i/
+│   ├── j/
+│   ├── k/
+│   ├── l/
+│   ├── m/
+│   ├── n/
+│   ├── o/
+│   ├── p/
+│   ├── q/
+│   ├── r/
+│   ├── s/
+│   ├── t/
+│   ├── u/
+│   ├── v/
+│   ├── w/
+│   ├── x/
+│   ├── y/
+│   └── z/
 │
-├── notebooks/
-│   └── model_training.ipynb
+├── Indian-Sign-Language-Recognition/
+│   ├── .idea/
+│   ├── Code/
+│   ├── Images/
+│   ├── Scripts/
+│   ├── .gitignore
+│   ├── model2.h5
+│   ├── pyvenv.cfg
+│   ├── README.md
+│   └── requirements.txt
 │
-├── src/
-│   ├── detection.py
-│   ├── prediction.py
-│   └── speech.py
+├── instance/
+│   └── database.db
 │
-├── requirements.txt
+├── isl_env/
+│   ├── Include/
+│   ├── Lib/
+│   ├── Scripts/
+│   ├── share/
+│   └── pyvenv.cfg
 │
-├── README.md
+├── isl_env_final/
 │
-└── main.py
+├── static/
+│   ├── logo.jpg
+│   └── style.css
+│
+├── templates/
+│   ├── index.html
+│   ├── login.html
+│   └── signup.html
+│
+├── app.py
+├── Final_1.py
+├── gestures.txt
+├── infrmatin.txt
+├── key_point.py
+├── keypoint_model.h5
+├── keypoint.csv
+├── login_details.txt
+├── model.h5
+├── Run.py
+├── test final.py
+├── test2.py
+├── training.py
+└── training2.py
 ```
 
----
+### 📂 Main Components
+
+| File / Folder                       | Purpose                                                       |
+| ----------------------------------- | ------------------------------------------------------------- |
+| `dataset - Gesture Speech/`         | Contains the gesture image dataset organized into A–Z classes |
+| `Indian-Sign-Language-Recognition/` | Main recognition project and supporting resources             |
+| `Code/`                             | Source code related to sign-language recognition              |
+| `Images/`                           | Project images and visual resources                           |
+| `Scripts/`                          | Supporting scripts                                            |
+| `model.h5`                          | Trained deep learning model                                   |
+| `model2.h5`                         | Additional trained model                                      |
+| `keypoint_model.h5`                 | Model trained using hand keypoint data                        |
+| `keypoint.csv`                      | Extracted hand keypoint dataset                               |
+| `training.py`                       | Model training code                                           |
+| `training2.py`                      | Additional training implementation                            |
+| `Final_1.py`                        | Main/final processing script                                  |
+| `Run.py`                            | Script for running the application                            |
+| `key_point.py`                      | Hand keypoint extraction/processing                           |
+| `app.py`                            | Web application backend                                       |
+| `templates/`                        | HTML pages for the web application                            |
+| `static/`                           | CSS and image files used by the web interface                 |
+| `instance/database.db`              | Application database                                          |
+| `gestures.txt`                      | Gesture-related information                                   |
+| `requirements.txt`                  | Python dependencies                                           |
+| `README.md`                         | Project documentation                                         |
+
+### 🧠 Model Files
+
+The project contains multiple trained models for experimentation and recognition:
+
+```text
+model.h5
+   │
+   └── Main trained recognition model
+
+model2.h5
+   │
+   └── Additional trained model
+
+keypoint_model.h5
+   │
+   └── Hand-keypoint based model
+```
+
+### 🌐 Web Application
+
+The project also contains a web interface:
+
+```text
+app.py
+   │
+   ├── templates/
+   │   ├── index.html
+   │   ├── login.html
+   │   └── signup.html
+   │
+   ├── static/
+   │   ├── logo.jpg
+   │   └── style.css
+   │
+   └── instance/
+       └── database.db
+```
+
+This structure allows the Sign2Voice system to provide a web-based interface in addition to the underlying sign-language recognition model.
+
 
 ## ⚙️ Installation
 
@@ -320,7 +439,7 @@ pip install -r requirements.txt
 Connect a webcam and run:
 
 ```bash
-python main.py
+python app.py
 ```
 
 The application will:
@@ -334,25 +453,7 @@ The application will:
 
 ---
 
-## 🖥️ Hardware Requirements
 
-Recommended:
-
-* Laptop/Desktop
-* Webcam
-* NVIDIA GPU for faster training
-* Minimum 8 GB RAM
-* Python 3.10+
-
-### Development Hardware
-
-The model was also trained using an:
-
-**NVIDIA GeForce RTX 2050 — 4 GB VRAM**
-
-GPU acceleration significantly reduces deep learning training time.
-
----
 
 ## 📈 Model Performance
 
